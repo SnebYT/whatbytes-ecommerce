@@ -1,3 +1,6 @@
+import ProductCard from '@/components/product/ProductCard';
+import products from '@/data/products.json';
+
 export default function Home() {
   return (
     <div className="container mx-auto px-4 py-8">
@@ -10,8 +13,10 @@ export default function Home() {
           </div>
         </aside>
         <div className="flex-1">
-          <div className="bg-white p-8 rounded-lg shadow-sm border border-gray-100 flex items-center justify-center min-h-[400px]">
-            <p className="text-gray-500">Product grid will be implemented in the next step.</p>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            {products.map((product) => (
+              <ProductCard key={product.id} product={product} />
+            ))}
           </div>
         </div>
       </div>

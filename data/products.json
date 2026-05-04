@@ -1,0 +1,66 @@
+[
+  {
+    "id": "1",
+    "title": "Wireless Noise-Cancelling Headphones",
+    "description": "Premium wireless headphones with active noise cancellation and 30-hour battery life.",
+    "price": 299.99,
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&q=80&w=500",
+    "category": "Electronics"
+  },
+  {
+    "id": "2",
+    "title": "Minimalist Men's Watch",
+    "description": "Elegant timepiece with a genuine leather strap and minimalist dial design.",
+    "price": 129.50,
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&q=80&w=500",
+    "category": "Clothing"
+  },
+  {
+    "id": "3",
+    "title": "Smart Home Security Camera",
+    "description": "1080p HD indoor/outdoor security camera with motion detection and two-way audio.",
+    "price": 89.99,
+    "image": "https://images.unsplash.com/photo-1557825835-b3540570b288?auto=format&fit=crop&q=80&w=500",
+    "category": "Electronics"
+  },
+  {
+    "id": "4",
+    "title": "Classic Denim Jacket",
+    "description": "Timeless denim jacket with a comfortable fit and durable construction.",
+    "price": 79.00,
+    "image": "https://images.unsplash.com/photo-1576871337622-98d48d1cf531?auto=format&fit=crop&q=80&w=500",
+    "category": "Clothing"
+  },
+  {
+    "id": "5",
+    "title": "Ceramic Coffee Mug Set",
+    "description": "Set of 4 artisan-crafted ceramic coffee mugs in earthy tones.",
+    "price": 34.99,
+    "image": "https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?auto=format&fit=crop&q=80&w=500",
+    "category": "Home"
+  },
+  {
+    "id": "6",
+    "title": "Ultra-Slim 4K Monitor",
+    "description": "27-inch 4K UHD monitor with ultra-thin bezels and vibrant color accuracy.",
+    "price": 349.00,
+    "image": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&q=80&w=500",
+    "category": "Electronics"
+  },
+  {
+    "id": "7",
+    "title": "Organic Cotton T-Shirt",
+    "description": "Super soft, 100% organic cotton t-shirt for everyday wear.",
+    "price": 24.50,
+    "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&q=80&w=500",
+    "category": "Clothing"
+  },
+  {
+    "id": "8",
+    "title": "Woven Throw Blanket",
+    "description": "Cozy, textured throw blanket perfect for the living room or bedroom.",
+    "price": 45.00,
+    "image": "https://images.unsplash.com/photo-1580584126903-c17d41830450?auto=format&fit=crop&q=80&w=500",
+    "category": "Home"
+  }
+]
